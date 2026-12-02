@@ -1,0 +1,19 @@
+[tools]
+tree-sitter = 'latest'
+'forgejo:GramEditor/gram' = 'latest'
+
+arduino-cli = 'latest'
+
+'npm:vscode-langservers-extracted' = 'latest'
+
+go = 'latest'
+'go:golang.org/x/tools/gopls' = 'latest'
+'go:github.com/golangci/golangci-lint/cmd/golangci-lint' = 'latest'
+
+python = 'latest'
+pipx = 'latest'
+
+rust = 'latest'
+
+zig = '0.15.1'
+zls = '0.15.1'

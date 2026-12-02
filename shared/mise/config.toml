@@ -1,0 +1,24 @@
+[tools]
+starship = 'latest'
+neovim = '0.12.2'
+
+bottom = 'latest'
+fastfetch = 'latest'
+yazi = 'latest'
+
+resvg = 'latest'
+ffmpeg = 'latest'
+fd = 'latest'
+ripgrep = 'latest'
+fzf = 'latest'
+zoxide = 'latest'
+imagemagick = 'latest'
+'aqua:ip7z/7zip' = 'latest'
+
+'npm:bash-language-server' = 'latest'
+shfmt = 'latest'
+
+lua-language-server = 'latest'
+stylua = 'latest'
+
+node = 'latest'

@@ -1,0 +1,24 @@
+[general]
+import = [ "./alacritty_rasmus.toml" ]
+
+live_config_reload = true
+
+[font]
+normal = { family = "JetBrainsMono Nerd Font", style = "SemiBold" }
+bold = { family = "JetBrainsMono Nerd Font", style = "Bold" }
+italic = { family = "JetBrainsMono Nerd Font", style = "SemiBold Italic" }
+bold_italic = { family = "JetBrainsMono Nerd Font", style = "Bold Italic" }
+size = 11.5
+
+[keyboard]
+bindings = [
+{ key = "c", mods = "Alt", action = "Copy"},
+{ key = "v", mods = "Alt", action = "Paste"}
+]
+
+[window]
+decorations_theme_variant = "Dark"
+# alacritty doesn't support this.
+# [font.features]
+# "*" = ["cv01", "cv02", "cv03", "cv11", "cv12"]
+

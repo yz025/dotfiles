@@ -1,0 +1,39 @@
+[[dotfiles]]
+original = "~/.config/starship.toml"
+copy = "./starship.toml"
+
+[[dotfiles]]
+original = "~/.config/stylua.toml"
+copy = "./stylua.toml"
+
+[[dotfiles]]
+original = "~/Documents/projects/.stylua.toml"
+copy = "./.stylua.toml"
+
+[[dotfiles]]
+original = "~/.config/wezterm"
+copy = "./wezterm"
+
+[[dotfiles]]
+original = "~/AppData/Roaming/alacritty"
+copy = "./alacritty"
+
+[[dotfiles]]
+original = "~/.config/winfetch"
+copy = "./winfetch"
+
+[[dotfiles]]
+original = "~/Documents/PowerShell"
+copy = "./pwsh"
+
+[[dotfiles]]
+original = "~/Documents/projects/.clang-format"
+copy = "./.clang-format"
+
+[[dotfiles]]
+original = "~/.config/nvim"
+copy = "./nvim"
+
+[[dotfiles]]
+original = "~/.config/yazi"
+copy = "./yazi"

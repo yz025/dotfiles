@@ -1,0 +1,9 @@
+FROM registry.fedoraproject.org/fedora-toolbox:45
+RUN dnf install -y \
+    @c-development \
+    clang \
+    lld \
+    cmake \
+    ninja-build \
+    gdb \
+    && dnf clean all
